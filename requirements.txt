@@ -10,3 +10,6 @@ ipykernel
 pydot
 protobuf==3.20.*
 openpyxl
+pyjanitor
+statsmodels
+imblearn
